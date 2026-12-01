@@ -22,7 +22,7 @@ for id in data:
 
     ids[id] += 1
 
-top_ids = math.prod(list(map(int, sorted(ids, key=ids.get)[:3])))
+top_ids_prod = math.prod(list(map(int, sorted(ids, key=ids.get, reverse=True)[:3])))
 
 
-print(top_ids)
+print(top_ids_prod)
