@@ -11,4 +11,4 @@ def process_input(day):
         headers={"User-Agent": "github.com/artvandervennet/advent-of-code"},
     )
     response.raise_for_status()
-    return response.text.splitlines()
+    return response.text

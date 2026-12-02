@@ -2,7 +2,7 @@ import math
 
 from process_input import process_input
 
-data = process_input(1)
+data = process_input(1).splitlines()
 
 ids = {}
 
