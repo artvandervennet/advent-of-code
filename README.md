@@ -23,7 +23,7 @@ pip install -r requirements.txt
 pip install -e .
 ```
 
-`pip install -e .` makes `process_input` importable from any script, so a day's solution runs with VS Code's run button or with `python day1/part1.py`.
+`pip install -e .` makes the `shared` folder importable from any script, so a day's solution runs with VS Code's run button or with `python day1/part1.py`.
 
 Puzzle inputs differ per account, so the scripts need your Advent of Code session cookie. Log in at adventofcode.com, open your browser's developer tools, and copy the value of the `session` cookie. Put it in a `.env` file in the repo root:
 

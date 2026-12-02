@@ -1,4 +1,4 @@
-from process_input import process_input
+from shared.process_input import process_input
 
 data = process_input(2).strip()
 
