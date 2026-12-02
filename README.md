@@ -6,8 +6,8 @@ Each day has a folder with one script per part:
 
 ```
 day1/
-  part1/unidentified-ids.py
-  part2/unidentified-ids.py
+  part1/unidentified_ids.py
+  part2/unidentified_ids.py
 ```
 
 The puzzle input isn't in the repo. Each script downloads it from adventofcode.com when it runs, using your session cookie.
@@ -32,8 +32,10 @@ AOC_SESSION=your-session-cookie
 
 ## Running a solution
 
+Run a part as a module from the repo root, so it can import `process_input`:
+
 ```sh
-python day1/part1/unidentified-ids.py
+python -m day1.part1.unidentified_ids
 ```
 
 The script prints the answer.
